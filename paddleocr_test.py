@@ -8,7 +8,7 @@ JOB_URL = "https://paddleocr.aistudio-app.com/api/v2/ocr/jobs"
 TOKEN = "77eacea6adfd037e6e9ac269253f219c62db41ab"
 MODEL = "PaddleOCR-VL-1.6"
 
-file_path = "test_image.jpg"
+file_path = "光华-生化肝肾功能.jpg"
 
 headers = {
     "Authorization": f"bearer {TOKEN}",
